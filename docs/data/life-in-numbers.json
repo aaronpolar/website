@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:25:07.395Z",
+  "updated": "2026-12-02T05:47:13.095Z",
   "metrics": {
     "github": {
       "ranges": {
@@ -13,12 +13,12 @@
     },
     "lastfm": {
       "ranges": {
-        "7d": 114,
-        "30d": 553,
-        "90d": 1376,
-        "180d": 3007,
-        "ytd": 3007,
-        "all": 3007
+        "7d": null,
+        "30d": null,
+        "90d": null,
+        "180d": null,
+        "ytd": null,
+        "all": null
       }
     },
     "steam": {
@@ -696,6 +696,10 @@
     },
     {
       "date": "2026-11-30",
+      "totalMinutes": 91962
+    },
+    {
+      "date": "2026-12-02",
       "totalMinutes": 91962
     }
   ]
